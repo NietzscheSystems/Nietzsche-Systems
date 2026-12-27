@@ -1,6 +1,6 @@
 # Nietzsche Systems
 
-[Visit Nietzsche Systems](https://nietzschesystems.github.io/Nietzsche-Systems/) · [Open Nietzsche Console](https://nietzschesystems.github.io/Nietzsche-Workspace/)
+[Visit Nietzsche Systems](https://nietzschesystems.github.io/Nietzsche-Systems/) · [Open Nietzsche Console](https://nietzschesystems.github.io/Nietzsche-Console/)
 
 We build tools, workflows, monitors and evaluation infrastructure for controlled, private AI and coding work. Nietzsche Console brings project records, ML Studio, automations and the Training Monitor together.
 
